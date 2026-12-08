@@ -584,7 +584,7 @@ importers:
         version: 7.3.2(@types/node@24.10.0)(sass@1.75.0)(sugarss@5.0.1(postcss@8.5.6))(terser@5.46.0)(yaml@2.8.3)
       vite-tsconfig-paths:
         specifier: ^5.1.4
-        version: 5.1.4(supports-color@8.1.1)(typescript@5.9.3)(vite@7.3.2(@types/node@24.10.0)(sass@1.75.0)(sugarss@5.0.1(postcss@8.5.8))(terser@5.46.0)(yaml@2.8.3))
+        version: 5.1.4(supports-color@8.1.1)(typescript@5.9.3)(vite@7.3.2(@types/node@24.10.0)(sass@1.75.0)(sugarss@5.0.1(postcss@8.5.6))(terser@5.46.0)(yaml@2.8.3))
 
   incubation/mantine-renderers:
     dependencies:
@@ -8247,8 +8247,8 @@ packages:
   write-stream@0.4.3:
     resolution: {integrity: sha512-IJrvkhbAnj89W/GAVdVgbnPiVw5Ntg/B4tc/MUCIEwj/g6JIww1DWJyB/yBMT3yw2/TkT6IUZ0+IYef3flEw8A==}
 
-  ws@8.19.0:
-    resolution: {integrity: sha512-blAT2mjOEIi0ZzruJfIhb3nps74PRWTCz1IjglWEEpQl5XS/UNama6u2/rjFkDDouqr4L67ry+1aGIALViWjDg==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -9097,7 +9097,7 @@ snapshots:
   '@eslint/config-array@0.21.2(supports-color@8.1.1)':
     dependencies:
       '@eslint/object-schema': 2.1.7
-      debug: 4.4.1(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@8.1.1)
       minimatch: 3.1.5
     transitivePeerDependencies:
       - supports-color
@@ -9113,7 +9113,7 @@ snapshots:
   '@eslint/eslintrc@3.3.6(supports-color@8.1.1)':
     dependencies:
       ajv: 6.15.0
-      debug: 4.4.1(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@8.1.1)
       espree: 10.4.0
       globals: 14.0.0
       ignore: 5.3.2
@@ -10031,7 +10031,7 @@ snapshots:
       recast: 0.23.11
       semver: 7.7.4
       util: 0.12.5
-      ws: 8.19.0
+      ws: 8.23.1
     optionalDependencies:
       prettier: 3.6.2
     transitivePeerDependencies:
@@ -12485,7 +12485,7 @@ snapshots:
 
   esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@8.1.1):
     dependencies:
-      debug: 4.4.1(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@8.1.1)
       esbuild: 0.25.12
     transitivePeerDependencies:
       - supports-color
@@ -12626,7 +12626,7 @@ snapshots:
       ajv: 6.15.0
       chalk: 4.1.2
       cross-spawn: 7.0.6
-      debug: 4.4.1(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@8.1.1)
       escape-string-regexp: 4.0.0
       eslint-scope: 8.4.0
       eslint-visitor-keys: 4.2.1
@@ -13892,7 +13892,7 @@ snapshots:
       whatwg-encoding: 2.0.0
       whatwg-mimetype: 3.0.0
       whatwg-url: 11.0.0
-      ws: 8.19.0
+      ws: 8.23.1
       xml-name-validator: 4.0.0
     transitivePeerDependencies:
       - bufferutil
@@ -15971,7 +15971,7 @@ snapshots:
       recast: 0.23.11
       semver: 7.7.4
       use-sync-external-store: 1.6.0(react@19.2.0)
-      ws: 8.19.0
+      ws: 8.23.1
     optionalDependencies:
       prettier: 3.6.2
     transitivePeerDependencies:
@@ -16594,6 +16594,17 @@ snapshots:
       - rollup
       - supports-color
 
+  vite-tsconfig-paths@5.1.4(supports-color@8.1.1)(typescript@5.9.3)(vite@7.3.2(@types/node@24.10.0)(sass@1.75.0)(sugarss@5.0.1(postcss@8.5.6))(terser@5.46.0)(yaml@2.8.3)):
+    dependencies:
+      debug: 4.4.1(supports-color@8.1.1)
+      globrex: 0.1.2
+      tsconfck: 3.1.6(typescript@5.9.3)
+    optionalDependencies:
+      vite: 7.3.2(@types/node@24.10.0)(sass@1.75.0)(sugarss@5.0.1(postcss@8.5.6))(terser@5.46.0)(yaml@2.8.3)
+    transitivePeerDependencies:
+      - supports-color
+      - typescript
+
   vite-tsconfig-paths@5.1.4(supports-color@8.1.1)(typescript@5.9.3)(vite@7.3.2(@types/node@24.10.0)(sass@1.75.0)(sugarss@5.0.1(postcss@8.5.8))(terser@5.46.0)(yaml@2.8.3)):
     dependencies:
       debug: 4.4.1(supports-color@8.1.1)
@@ -16850,7 +16861,7 @@ snapshots:
     dependencies:
       readable-stream: 0.0.4
 
-  ws@8.19.0: {}
+  ws@8.23.1: {}
 
   wsl-utils@0.1.0:
     dependencies:
