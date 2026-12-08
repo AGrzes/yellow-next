@@ -60,7 +60,7 @@
     "tsconfig-paths": "^4.2.0",
     "typescript": "^5.4.2",
     "webpack": "5.104.1",
-    "webpack-dev-middleware": "7.2.1",
+    "webpack-dev-middleware": "7.4.6",
     "yaml": "^2.8.3"
   },
   "devDependencies": {
